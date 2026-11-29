@@ -671,4 +671,11 @@ a.u-icon:hover {
   box-sizing: border-box;
 }
 
+.u-topic img,
+.u-topic img.fill,
+.u-pub img {
+  background: #ececec;
+  border-color: #d4d4d4;
+}
+
 /*# sourceMappingURL=untamed.css.map */
