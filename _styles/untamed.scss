@@ -694,3 +694,27 @@ a.u-icon:hover {
 [data-dark="true"] main :is(h1, h2, h3, h4) {
   color: #ffffff;
 }
+
+// homepage and research figures: white frame with soft shadow
+.u-topic img,
+.u-topic img.fill {
+  padding: 10px;
+  background: #ffffff;
+  border: 1px solid #dcdcdc;
+  border-radius: 10px;
+  box-shadow: 0 3px 12px rgba(0, 0, 0, 0.08);
+}
+
+.u-topic img.fill {
+  object-fit: cover;
+  padding: 8px;
+}
+
+// selected publications: rounded figure frames
+.u-pub img {
+  padding: 6px;
+  background: #ffffff;
+  border: 1px solid #e6e6e6;
+  border-radius: 8px;
+  box-sizing: border-box;
+}
