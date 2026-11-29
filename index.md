@@ -22,8 +22,8 @@
     <p>We bring effector proteins to transcription factors to switch oncogenic genes off.</p>
   </div>
   <div class="u-topic">
-    <h3>Peptide ligands</h3>
-    <div class="u-placeholder"><i class="fa-solid fa-vials"></i><span>Figure coming soon</span></div>
+    <h3>Peptide chemistry</h3>
+    <img src="{{ 'images/research-peptide-chemistry.png' | relative_url }}" alt="Parallel or combinatorial synthesis of linear and cyclic peptides, and affinity selection mass spectrometry for high-throughput ligand discovery">
     <p>We discover peptide and peptidomimetic ligands in high throughput.</p>
   </div>
   <div class="u-topic">
