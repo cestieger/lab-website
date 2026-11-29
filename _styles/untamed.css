@@ -641,4 +641,12 @@ a.u-icon:hover {
   object-fit: cover;
 }
 
+[data-dark=true] .u-pub {
+  background: #262626;
+}
+
+[data-dark=true] main :is(h1, h2, h3, h4) {
+  color: #ffffff;
+}
+
 /*# sourceMappingURL=untamed.css.map */
