@@ -719,12 +719,18 @@ a.u-icon:hover {
   box-sizing: border-box;
 }
 
-// grey frames around figures
+// figure frames: white with grey edges
 .u-topic img,
-.u-topic img.fill,
 .u-pub img {
-  background: #ececec;
-  border-color: #d4d4d4;
+  background: #ffffff;
+  border: 1.5px solid #c9c9c9;
+  box-shadow: none;
+}
+
+// full-bleed figure (covalent chemistries): no white margin, rounded corners
+.u-topic img.fill {
+  padding: 0;
+  border-radius: 10px;
 }
 
 // Impressum page
