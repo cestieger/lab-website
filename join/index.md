@@ -9,11 +9,6 @@ nav:
 
 {% include section.html %}
 
-<div class="u-title">
-  <h2>Open Positions</h2>
-  <span class="u-byline">Technical University of Munich · from January 2027</span>
-</div>
-
 <p class="u-intro">We are always looking for motivated people to join the lab at the Technical University of Munich.</p>
 
 <div class="u-boxes three">
