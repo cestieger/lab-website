@@ -723,4 +723,9 @@ a.u-icon:hover {
   border-width: 3px;
 }
 
+.citation-publisher,
+.u-meta em {
+  font-style: italic;
+}
+
 /*# sourceMappingURL=untamed.css.map */
