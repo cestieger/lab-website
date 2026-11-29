@@ -46,24 +46,23 @@
 
 <div class="u-boxes three">
   <div class="u-box">
-    <div class="u-icon"><i class="fa-solid fa-flask"></i></div>
+    <a href="{{ 'join' | relative_url }}" class="u-icon" aria-label="Open positions"><i class="fa-solid fa-flask"></i></a>
     <h3>Doctoral researcher</h3>
     <span class="u-byline">Peptide chemistry and induced proximity</span>
   </div>
   <div class="u-box">
-    <div class="u-icon"><i class="fa-solid fa-vials"></i></div>
+    <a href="{{ 'join' | relative_url }}" class="u-icon" aria-label="Open positions"><i class="fa-solid fa-vials"></i></a>
     <h3>Student assistant <span class="nowrap">(8 h/week)</span></h3>
     <span class="u-byline">Protein expression and biochemistry</span>
   </div>
   <div class="u-box">
-    <div class="u-icon"><i class="fa-solid fa-graduation-cap"></i></div>
-    <h3>Bachelor's and Master's thesis students</h3>
+    <a href="{{ 'join' | relative_url }}" class="u-icon" aria-label="Open positions"><i class="fa-solid fa-graduation-cap"></i></a>
+    <h3>BSc/MSc-Thesis and internship students</h3>
     <span class="u-byline">Interdisciplinary projects</span>
   </div>
 </div>
 
 <div class="u-cta">
-  <a href="{{ 'join' | relative_url }}" class="button">Open positions</a>
   <a href="mailto:chs996@gmail.com" class="button">Get in touch</a>
 </div>
 

@@ -19,7 +19,7 @@ nav:
 <div class="u-boxes three">
   <div class="u-box">
     <div class="u-icon"><i class="fa-solid fa-flask"></i></div>
-    <h3>PhD student</h3>
+    <h3>Doctoral Researcher</h3>
     <span class="u-byline">Kekulé Fellowship of the FCI</span>
     <p>We currently have an open position for a doctoral researcher (funded via a Kekulé Fellowship of the FCI) in peptide chemistry and induced proximity. The ideal candidate has experience in synthetic organic chemistry, peptide chemistry or biochemistry. Knowledge of mass spectrometry-based proteomics, metabolomics or lipidomics is a strong plus. If you are interested, just drop Christian an <a href="mailto:chs996@gmail.com">email</a> with your CV and a short motivation statement.</p>
   </div>
@@ -31,9 +31,9 @@ nav:
   </div>
   <div class="u-box">
     <div class="u-icon"><i class="fa-solid fa-graduation-cap"></i></div>
-    <h3>Master's and Bachelor's theses</h3>
+    <h3>BSc/MSc-Thesis and internship students</h3>
     <span class="u-byline">Interdisciplinary projects</span>
-    <p>We have several exciting interdisciplinary research projects in organic chemistry, peptide synthesis and biochemistry waiting for you. If you are interested, please drop Christian an <a href="mailto:chs996@gmail.com">email</a> including a summary of your previous experience, your preferred starting date and the direction you are most excited about.</p>
+    <p>We have several exciting interdisciplinary research projects in organic chemistry and peptide chemistry, proteomics and biochemistry waiting for you. If you are interested, please drop Christian an <a href="mailto:chs996@gmail.com">email</a> including a summary of your previous experience, your preferred starting date and the direction you are most excited about.</p>
   </div>
 </div>
 

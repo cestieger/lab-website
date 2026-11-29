@@ -662,3 +662,15 @@ main > section:first-child:has(.u-banner) .u-banner p {
     min-height: calc(var(--art-w) * 0.2584 + 120px);
   }
 }
+
+// linked icon circles
+a.u-icon {
+  text-decoration: none;
+  transition: background var(--transition), transform var(--transition);
+}
+
+a.u-icon:hover {
+  background: $accent-hover;
+  color: $dark;
+  transform: scale(1.04);
+}
