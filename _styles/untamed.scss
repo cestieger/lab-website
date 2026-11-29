@@ -768,3 +768,9 @@ a.u-icon:hover {
   padding: 0 4px;
   border-radius: 3px;
 }
+
+// research figures: thicker grey edge
+.u-topic img,
+.u-topic img.fill {
+  border-width: 3px;
+}
