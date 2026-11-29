@@ -25,13 +25,13 @@ nav:
   </div>
   <div class="u-box">
     <div class="u-icon"><i class="fa-solid fa-vials"></i></div>
-    <h3>Student assistant</h3>
+    <h3>Student Assistant</h3>
     <span class="u-byline">8 hours per week</span>
     <p>We have an open position for a student assistant to work on recombinant protein expression and biochemical experiments. Previous experience in biochemistry or molecular biology is required. If you are interested, please <a href="mailto:chs996@gmail.com">email</a> Christian a short motivation statement and describe your previous research experience with proteins.</p>
   </div>
   <div class="u-box">
     <div class="u-icon"><i class="fa-solid fa-graduation-cap"></i></div>
-    <h3>BSc/MSc-Thesis and internship students</h3>
+    <h3>BSc/MSc-Thesis and Internship Students</h3>
     <span class="u-byline">Interdisciplinary projects</span>
     <p>We have several exciting interdisciplinary research projects in organic chemistry and peptide chemistry, proteomics and biochemistry waiting for you. If you are interested, please drop Christian an <a href="mailto:chs996@gmail.com">email</a> including a summary of your previous experience, your preferred starting date and the direction you are most excited about.</p>
   </div>
