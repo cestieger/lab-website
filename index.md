@@ -17,17 +17,17 @@
 
 <div class="u-topics">
   <div class="u-topic">
-    <h3>Induced proximity</h3>
+    <h3>Induced Proximity</h3>
     <img src="{{ 'images/research-figure-v3.png' | relative_url }}" alt="Induced proximity: an epigenetic effector is recruited to a transcription factor, switching target genes off">
     <p>We bring effector proteins to transcription factors to switch oncogenic genes off.</p>
   </div>
   <div class="u-topic">
-    <h3>Peptide chemistry</h3>
+    <h3>Peptide Chemistry</h3>
     <img src="{{ 'images/research-peptide-chemistry.png' | relative_url }}" alt="Parallel or combinatorial synthesis of linear and cyclic peptides, and affinity selection mass spectrometry for high-throughput ligand discovery">
     <p>We discover peptide and peptidomimetic ligands in high throughput.</p>
   </div>
   <div class="u-topic">
-    <h3>Covalent chemistries</h3>
+    <h3>Covalent Chemistries</h3>
     <img class="fill" src="{{ 'images/research-structure.jpg' | relative_url }}" alt="Covalent ligand bound in a protein pocket">
     <p>We develop new covalent chemistries to target proteins selectively.</p>
   </div>
@@ -76,7 +76,7 @@
   <a class="u-pub" href="https://doi.org/10.1021/acscentsci.5c02277" target="_blank" rel="noopener">
     <img src="{{ 'images/publications/acscentsci-5c02277.jpg' | relative_url }}" alt="">
     <span class="u-pub-title">Targeted Transcriptional Repression by Induced Proximity</span>
-    <span class="u-meta">ACS Central Science, 2026</span>
+    <span class="u-meta">ACS Cent. Sci., 2026</span>
   </a>
   <a class="u-pub" href="https://doi.org/10.1021/jacs.5c22349" target="_blank" rel="noopener">
     <img src="{{ 'images/publications/jacs-5c22349.jpg' | relative_url }}" alt="">
@@ -86,7 +86,7 @@
   <a class="u-pub" href="https://doi.org/10.1038/s41557-025-01915-8" target="_blank" rel="noopener">
     <img src="{{ 'images/publications/s41557-025-01915-8.png' | relative_url }}" alt="">
     <span class="u-pub-title">Nucleoside diphosphate kinase A (NME1) catalyses its own oligophosphorylation</span>
-    <span class="u-meta">Nature Chemistry, 2025</span>
+    <span class="u-meta">Nat. Chem., 2025</span>
   </a>
   <a class="u-pub" href="https://doi.org/10.1002/anie.202508656" target="_blank" rel="noopener">
     <img src="{{ 'images/publications/anie-202508656.jpg' | relative_url }}" alt="">

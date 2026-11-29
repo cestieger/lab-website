@@ -20,17 +20,17 @@ nav:
 
 <div class="u-topics">
   <div class="u-topic">
-    <h3>Induced proximity</h3>
+    <h3>Induced Proximity</h3>
     <img src="{{ 'images/research-figure-v3.png' | relative_url }}" alt="Induced proximity: an epigenetic effector is recruited to a transcription factor, switching target genes off">
     <p>Chemical inducers of proximity recruit epigenetic effectors to transcription factors and switch oncogenic target genes off.</p>
   </div>
   <div class="u-topic">
-    <h3>Peptide chemistry</h3>
+    <h3>Peptide Chemistry</h3>
     <img src="{{ 'images/research-peptide-chemistry.png' | relative_url }}" alt="Parallel or combinatorial synthesis of linear and cyclic peptides, and affinity selection mass spectrometry for high-throughput ligand discovery">
     <p>We make linear and cyclic peptides by parallel or combinatorial synthesis and use affinity selection mass spectrometry for high-throughput ligand discovery.</p>
   </div>
   <div class="u-topic">
-    <h3>Covalent chemistries</h3>
+    <h3>Covalent Chemistries</h3>
     <img class="fill" src="{{ 'images/research-structure.jpg' | relative_url }}" alt="Covalent ligand bound in a protein pocket">
     <p>We develop new covalent chemistries to target proteins selectively and to build modular chemical tools.</p>
   </div>
