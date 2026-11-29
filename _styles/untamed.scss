@@ -774,3 +774,9 @@ a.u-icon:hover {
 .u-topic img.fill {
   border-width: 3px;
 }
+
+// journal names in italics
+.citation-publisher,
+.u-meta em {
+  font-style: italic;
+}
