@@ -144,6 +144,8 @@
   orcid: 0000-0001-5829-2307
   plugin: sources.py
   file: sources.yaml
+  highlight: true
+  image: images/publications/s41557-025-01915-8.png
 - id: doi:10.1021/jacs.5c02981
   title: Orthogonal Site-Specific Dual Bioconjugation of Aryl and Alkyl Thiols
   authors:
@@ -301,10 +303,8 @@
   date: '2021-06-03'
   link: https://doi.org/gkdjgh
   orcid: 0000-0001-5829-2307
-  plugin: sources.py
-  file: sources.yaml
-  highlight: true
-  image: images/publications/anie-202100683.jpg
+  plugin: orcid.py
+  file: orcid.yaml
 - id: doi:10.1021/ACS.JPROTEOME.0C01000
   title: 'MS Annika: A New Cross-Linking Search Engine'
   authors:
