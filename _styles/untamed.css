@@ -678,4 +678,39 @@ a.u-icon:hover {
   border-color: #d4d4d4;
 }
 
+.u-legal {
+  max-width: 640px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+.u-legal h2 {
+  margin-bottom: 0 !important;
+}
+
+.u-legal p {
+  text-align: center !important;
+}
+
+.u-legal-sub {
+  margin-top: 0.2em;
+  color: var(--gray);
+  font-size: 0.8rem;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+}
+
+.u-legal-note {
+  margin-top: 2em;
+  color: var(--dark-gray);
+  font-size: 0.95rem;
+}
+
+.todo {
+  background: #fff3cd;
+  color: #8a6410;
+  padding: 0 4px;
+  border-radius: 3px;
+}
+
 /*# sourceMappingURL=untamed.css.map */
