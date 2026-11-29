@@ -98,7 +98,7 @@
     <span class="u-pub-title">DFT-Guided Discovery of Ethynyl-Triazolyl-Phosphinates as Modular Electrophiles</span>
     <span class="u-meta">Angew. Chem. Int. Ed., 2022</span>
   </a>
-/div>
+</div>
 
 <div class="u-cta">
   <a href="{{ 'publications' | relative_url }}" class="button">See full list of publications</a>
