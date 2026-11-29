@@ -28,7 +28,7 @@
   </div>
   <div class="u-topic">
     <h3>Covalent chemistries</h3>
-    <img class="fill" src="{{ 'images/research-structure.jpg' | relative_url }}" alt="Crystal structure of a covalent inhibitor bound in a protein pocket">
+    <img class="fill" src="{{ 'images/research-structure.jpg' | relative_url }}" alt="Covalent ligand bound in a protein pocket">
     <p>We develop new covalent chemistries to target proteins selectively.</p>
   </div>
 </div>
