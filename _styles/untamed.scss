@@ -680,3 +680,8 @@ a.u-icon:hover {
   background: #ffffff;
   box-sizing: border-box;
 }
+
+.u-topic img.fill {
+  padding: 0;
+  object-fit: cover;
+}
