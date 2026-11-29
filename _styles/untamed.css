@@ -718,4 +718,9 @@ a.u-icon:hover {
   border-radius: 3px;
 }
 
+.u-topic img,
+.u-topic img.fill {
+  border-width: 3px;
+}
+
 /*# sourceMappingURL=untamed.css.map */
