@@ -9,8 +9,7 @@
 {% include section.html %}
 
 <div class="u-title">
-  <h2>Research</h2>
-  <span class="u-byline">Chemical tools to modulate oncogenic transcription</span>
+  <h2>Chemical Biology and Induced Proximity for Novel Therapeutics</h2>
 </div>
 
 <p class="u-intro">We combine new covalent chemistries, high-throughput discovery of peptide and peptidomimetic ligands, and induced proximity to design chemical tools that modulate oncogenic transcription.</p>
