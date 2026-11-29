@@ -18,17 +18,17 @@
   <div class="u-topic">
     <h3>Induced Proximity</h3>
     <img src="{{ 'images/research-figure-v3.png' | relative_url }}" alt="Induced proximity: an epigenetic effector is recruited to a transcription factor, switching target genes off">
-    <p>We bring effector proteins to transcription factors to switch oncogenic genes off.</p>
+    <p>We bring effector proteins to transcription factors to modulate their transcriptional output.</p>
   </div>
   <div class="u-topic">
     <h3>Peptide Chemistry</h3>
     <img src="{{ 'images/research-peptide-chemistry-v2.png' | relative_url }}" alt="Parallel or combinatorial synthesis of linear and cyclic peptides, and affinity selection mass spectrometry for high-throughput ligand discovery">
-    <p>We discover peptide and peptidomimetic ligands in high throughput.</p>
+    <p>We use high-throughput synthesis and screening to discover peptide and peptidomimetic ligands.</p>
   </div>
   <div class="u-topic">
     <h3>Covalent Chemistries</h3>
     <img class="fill" src="{{ 'images/research-structure.jpg' | relative_url }}" alt="Covalent ligand bound in a protein pocket">
-    <p>We develop new covalent chemistries to target proteins selectively.</p>
+    <p>We develop new covalent chemistries to selectively target proteins that are considered undruggable.</p>
   </div>
 </div>
 
