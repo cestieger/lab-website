@@ -672,10 +672,15 @@ a.u-icon:hover {
 }
 
 .u-topic img,
-.u-topic img.fill,
 .u-pub img {
-  background: #ececec;
-  border-color: #d4d4d4;
+  background: #ffffff;
+  border: 1.5px solid #c9c9c9;
+  box-shadow: none;
+}
+
+.u-topic img.fill {
+  padding: 0;
+  border-radius: 10px;
 }
 
 .u-legal {
