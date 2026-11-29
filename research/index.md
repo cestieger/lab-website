@@ -26,7 +26,7 @@ nav:
   </div>
   <div class="u-topic">
     <h3>Peptide Chemistry</h3>
-    <img src="{{ 'images/research-peptide-chemistry.png' | relative_url }}" alt="Parallel or combinatorial synthesis of linear and cyclic peptides, and affinity selection mass spectrometry for high-throughput ligand discovery">
+    <img src="{{ 'images/research-peptide-chemistry-v2.png' | relative_url }}" alt="Parallel or combinatorial synthesis of linear and cyclic peptides, and affinity selection mass spectrometry for high-throughput ligand discovery">
     <p>We make linear and cyclic peptides by parallel or combinatorial synthesis and use affinity selection mass spectrometry for high-throughput ligand discovery.</p>
   </div>
   <div class="u-topic">

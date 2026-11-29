@@ -23,7 +23,7 @@
   </div>
   <div class="u-topic">
     <h3>Peptide Chemistry</h3>
-    <img src="{{ 'images/research-peptide-chemistry.png' | relative_url }}" alt="Parallel or combinatorial synthesis of linear and cyclic peptides, and affinity selection mass spectrometry for high-throughput ligand discovery">
+    <img src="{{ 'images/research-peptide-chemistry-v2.png' | relative_url }}" alt="Parallel or combinatorial synthesis of linear and cyclic peptides, and affinity selection mass spectrometry for high-throughput ligand discovery">
     <p>We discover peptide and peptidomimetic ligands in high throughput.</p>
   </div>
   <div class="u-topic">
