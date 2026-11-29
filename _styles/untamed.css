@@ -636,4 +636,9 @@ a.u-icon:hover {
   box-sizing: border-box;
 }
 
+.u-topic img.fill {
+  padding: 0;
+  object-fit: cover;
+}
+
 /*# sourceMappingURL=untamed.css.map */
