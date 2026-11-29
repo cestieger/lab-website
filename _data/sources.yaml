@@ -113,9 +113,9 @@
   highlight: true
 - id: doi:10.1002/ANIE.202508656
   highlight: true
-- id: doi:10.1002/ANIE.202205348
+- id: doi:10.1038/s41557-025-01915-8
   highlight: true
-- id: doi:10.1002/ANIE.202100683
+- id: doi:10.1002/ANIE.202205348
   highlight: true
 
 # Abstract figures, shown only in Selected Publications
@@ -127,5 +127,5 @@
   image: images/publications/anie-202508656.jpg
 - id: doi:10.1002/ANIE.202205348
   image: images/publications/anie-202205348.jpg
-- id: doi:10.1002/ANIE.202100683
-  image: images/publications/anie-202100683.jpg
+- id: doi:10.1038/s41557-025-01915-8
+  image: images/publications/s41557-025-01915-8.png

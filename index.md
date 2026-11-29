@@ -83,6 +83,11 @@
     <span class="u-pub-title">Modular Vinyl Phosphonamidates for Cysteine-Directed Protein Targeting</span>
     <span class="u-meta">J. Am. Chem. Soc., 2026</span>
   </a>
+  <a class="u-pub" href="https://doi.org/10.1038/s41557-025-01915-8" target="_blank" rel="noopener">
+    <img src="{{ 'images/publications/s41557-025-01915-8.png' | relative_url }}" alt="">
+    <span class="u-pub-title">Nucleoside diphosphate kinase A (NME1) catalyses its own oligophosphorylation</span>
+    <span class="u-meta">Nature Chemistry, 2025</span>
+  </a>
   <a class="u-pub" href="https://doi.org/10.1002/anie.202508656" target="_blank" rel="noopener">
     <img src="{{ 'images/publications/anie-202508656.jpg' | relative_url }}" alt="">
     <span class="u-pub-title">Unsaturated Phosphine Oxides for Modular Antibody Rebridging and Single Reagent Peptide-Cyclization-Bioconjugation</span>
@@ -93,12 +98,7 @@
     <span class="u-pub-title">DFT-Guided Discovery of Ethynyl-Triazolyl-Phosphinates as Modular Electrophiles</span>
     <span class="u-meta">Angew. Chem. Int. Ed., 2022</span>
   </a>
-  <a class="u-pub" href="https://doi.org/10.1002/anie.202100683" target="_blank" rel="noopener">
-    <img src="{{ 'images/publications/anie-202100683.jpg' | relative_url }}" alt="">
-    <span class="u-pub-title">Diethynyl Phosphinates for Cysteine-Selective Protein Labeling and Disulfide Rebridging</span>
-    <span class="u-meta">Angew. Chem. Int. Ed., 2021</span>
-  </a>
-</div>
+/div>
 
 <div class="u-cta">
   <a href="{{ 'publications' | relative_url }}" class="button">See full list of publications</a>
