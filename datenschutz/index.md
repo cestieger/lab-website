@@ -65,7 +65,7 @@ title: Datenschutz
 </p>
 
 <p class="u-legal-note">
-  Stand: <span class="todo">[Datum]</span>
+  Stand: 1. Dezember 2026
 </p>
 
 <h3>Summary in English</h3>
