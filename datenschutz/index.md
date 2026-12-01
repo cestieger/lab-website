@@ -17,7 +17,7 @@ title: Datenschutz
   Technische Universität München<br>
   Department of Chemistry<br>
   Lichtenbergstraße 4, 85748 Garching bei München<br>
-  E-Mail: <a href="mailto:chs996@gmail.com">chs996@gmail.com</a> <span class="todo">[TUM-E-Mail-Adresse]</span>
+  E-Mail: <a href="mailto:chs996@gmail.com">chs996@gmail.com</a>
 </p>
 
 <h3>2. Hosting</h3>
@@ -43,7 +43,6 @@ title: Datenschutz
   Wenn Sie uns per E-Mail kontaktieren, zum Beispiel mit einer Bewerbung, verarbeiten wir die von Ihnen übermittelten Daten, um Ihre Anfrage zu bearbeiten.
   Rechtsgrundlage ist Art. 6 Abs. 1 lit. b DSGVO, soweit die Anfrage auf ein Beschäftigungs- oder Betreuungsverhältnis abzielt, ansonsten Art. 6 Abs. 1 lit. f DSGVO.
   Die Daten werden gelöscht, sobald sie für diesen Zweck nicht mehr erforderlich sind und keine gesetzlichen Aufbewahrungspflichten bestehen.
-  <span class="todo">[E-Mail-Anbieter nach Umstellung auf die TUM-Adresse prüfen]</span>
 </p>
 
 <h3>5. Links zu anderen Websites</h3>

@@ -21,7 +21,7 @@ title: Impressum
 </p>
 
 <p>
-  E-Mail: <a href="mailto:chs996@gmail.com">chs996@gmail.com</a> <span class="todo">[TUM-E-Mail-Adresse]</span>
+  E-Mail: <a href="mailto:chs996@gmail.com">chs996@gmail.com</a>
 </p>
 
 <p class="u-legal-note">
