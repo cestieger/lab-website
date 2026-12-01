@@ -107,3 +107,18 @@
 <div class="u-cta">
   <a href="{{ 'publications' | relative_url }}" class="button">See full list of publications</a>
 </div>
+
+{% include section.html %}
+
+<div class="u-contact">
+  <div class="u-icon"><i class="fa-solid fa-location-dot"></i></div>
+  <h2>Find Us</h2>
+  <p>
+    Stieger Lab<br>
+    TUM Department of Chemistry<br>
+    Lichtenbergstraße 4<br>
+    85748 Garching bei München<br>
+    Germany
+  </p>
+  <a href="mailto:chs996@gmail.com" class="button">Email Christian</a>
+</div>

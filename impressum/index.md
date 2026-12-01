@@ -14,9 +14,9 @@ title: Impressum
 <p>
   <strong>Dr. Christian E. Stieger</strong><br>
   Technische Universität München<br>
-  <span class="todo">[Fakultät / Department]</span><br>
-  <span class="todo">[Straße und Hausnummer]</span><br>
-  <span class="todo">[PLZ]</span> München<br>
+  Department of Chemistry<br>
+  Lichtenbergstraße 4<br>
+  85748 Garching bei München<br>
   Deutschland
 </p>
 

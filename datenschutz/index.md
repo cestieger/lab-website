@@ -15,8 +15,8 @@ title: Datenschutz
 <p>
   Dr. Christian E. Stieger<br>
   Technische Universität München<br>
-  <span class="todo">[Fakultät / Department]</span><br>
-  <span class="todo">[Straße und Hausnummer]</span>, <span class="todo">[PLZ]</span> München<br>
+  Department of Chemistry<br>
+  Lichtenbergstraße 4, 85748 Garching bei München<br>
   E-Mail: <a href="mailto:chs996@gmail.com">chs996@gmail.com</a> <span class="todo">[TUM-E-Mail-Adresse]</span>
 </p>
 
