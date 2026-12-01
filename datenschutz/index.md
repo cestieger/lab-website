@@ -26,7 +26,8 @@ title: Datenschutz
   Beim Aufruf der Website verarbeitet GitHub technisch notwendige Zugriffsdaten, insbesondere Ihre IP-Adresse, Datum und Uhrzeit des Zugriffs sowie Informationen zu Browser und Betriebssystem.
   Diese Daten sind erforderlich, um die Website auszuliefern; GitHub kann die IP-Adressen außerdem zu Sicherheitszwecken protokollieren.
   Rechtsgrundlage ist Art. 6 Abs. 1 lit. f DSGVO (berechtigtes Interesse an einer sicheren und funktionsfähigen Bereitstellung der Website).
-  Dabei können Daten in die USA übermittelt werden. <span class="todo">[Grundlage der Übermittlung ergänzen, z.&nbsp;B. EU-U.S. Data Privacy Framework oder Standardvertragsklauseln]</span>
+  Dabei können Daten in die USA übermittelt werden.
+  GitHub stützt solche Übermittlungen nach eigenen Angaben auf die von der Europäischen Kommission genehmigten Standardvertragsklauseln (Art. 46 Abs. 2 lit. c DSGVO); darüber hinaus ist GitHub nach dem EU-U.S. Data Privacy Framework zertifiziert.
   Weitere Informationen: <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement" target="_blank" rel="noopener">Datenschutzerklärung von GitHub</a>.
 </p>
 
@@ -55,7 +56,12 @@ title: Datenschutz
 <p>
   Sie haben das Recht auf Auskunft (Art. 15 DSGVO), Berichtigung (Art. 16), Löschung (Art. 17), Einschränkung der Verarbeitung (Art. 18), Datenübertragbarkeit (Art. 20) und Widerspruch gegen die Verarbeitung (Art. 21).
   Wenden Sie sich dazu an die oben genannte E-Mail-Adresse.
-  Außerdem können Sie sich bei einer Datenschutz-Aufsichtsbehörde beschweren (Art. 77 DSGVO). <span class="todo">[zuständige Aufsichtsbehörde]</span>
+  Außerdem können Sie sich bei einer Datenschutz-Aufsichtsbehörde beschweren (Art. 77 DSGVO):
+</p>
+<p>
+  Bayerisches Landesamt für Datenschutzaufsicht<br>
+  Promenade 18, 91522 Ansbach<br>
+  <a href="https://www.lda.bayern.de" target="_blank" rel="noopener">www.lda.bayern.de</a>
 </p>
 
 <p class="u-legal-note">
