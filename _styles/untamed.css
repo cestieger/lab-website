@@ -728,4 +728,14 @@ a.u-icon:hover {
   font-style: italic;
 }
 
+.u-pub-authors {
+  font-size: 0.8rem;
+  line-height: 1.4;
+  color: var(--dark-gray);
+}
+
+.u-pub-authors strong {
+  font-weight: 600;
+}
+
 /*# sourceMappingURL=untamed.css.map */
