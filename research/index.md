@@ -10,8 +10,7 @@ nav:
 {% include section.html %}
 
 <div class="u-title">
-  <h2>Chemistry to Control Transcription</h2>
-  <span class="u-byline">Chemical tools to modulate oncogenic transcription</span>
+  <h2>Chemical Biology and Induced Proximity for Novel Therapeutics</h2>
 </div>
 
 <p class="u-intro">The Stieger Lab works at the interface of synthetic chemistry, chemical biology and drug discovery. Our long-term goal is to develop new therapeutic strategies against cancer and to gain a deeper understanding of how chromatin regulation shapes gene expression.</p>
