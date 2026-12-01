@@ -1,3 +1,7 @@
+{% if site.noindex %}
+  <meta name="robots" content="noindex, nofollow">
+{% endif %}
+
 {% assign filename = page.path | split: "/" | last %}
 {% if page.name and page.name != filename %}
   {% assign title = page.name %}

@@ -3,6 +3,9 @@ title: Stieger Lab
 subtitle:
 url: "https://cestieger.github.io"
 
+# keep search engines off the site until launch (set to false to go public)
+noindex: true
+
 # show posts dated in the future (e.g. the January 2027 opening post)
 future: true
 

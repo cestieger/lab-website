@@ -795,3 +795,24 @@ a.u-icon:hover {
 .citation-image {
   margin: 14px 0 14px 24px;
 }
+
+// long legal text: left-aligned for readability
+.u-legal-long {
+  max-width: 760px;
+  text-align: left;
+}
+
+.u-legal-long h2,
+.u-legal-long .u-legal-sub {
+  text-align: center !important;
+}
+
+.u-legal-long h3 {
+  margin: 1.8em 0 0.4em !important;
+  font-size: 1.1rem !important;
+  text-align: left;
+}
+
+.u-legal-long p {
+  text-align: left !important;
+}
