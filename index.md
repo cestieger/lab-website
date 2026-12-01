@@ -75,26 +75,31 @@
   <a class="u-pub" href="https://doi.org/10.1021/acscentsci.5c02277" target="_blank" rel="noopener">
     <img src="{{ 'images/publications/acscentsci-5c02277.jpg' | relative_url }}" alt="">
     <span class="u-pub-title">Targeted Transcriptional Repression by Induced Proximity</span>
+    <span class="u-pub-authors"><strong>C.E. Stieger</strong>, X. Chen, C.C. Kuismi et al.</span>
     <span class="u-meta"><em>ACS Cent. Sci.</em>, 2026</span>
   </a>
   <a class="u-pub" href="https://doi.org/10.1021/jacs.5c22349" target="_blank" rel="noopener">
     <img src="{{ 'images/publications/jacs-5c22349.jpg' | relative_url }}" alt="">
     <span class="u-pub-title">Modular Vinyl Phosphonamidates for Cysteine-Directed Protein Targeting</span>
+    <span class="u-pub-authors"><strong>C.E. Stieger</strong>, C. Völkel, M.B. Bertelsen et al.</span>
     <span class="u-meta"><em>J. Am. Chem. Soc.</em>, 2026</span>
+  </a>
+  <a class="u-pub" href="https://doi.org/10.64898/2026.01.13.697720" target="_blank" rel="noopener">
+    <img src="{{ 'images/publications/parg-probes-2026.png' | relative_url }}" alt="">
+    <span class="u-pub-title">Active Site-Directed Probes for Targeting Bacterial Phosphoarginine Phosphatases</span>
+    <span class="u-pub-authors"><strong>C.E. Stieger</strong>, Y. El Harraoui, L. Brennan et al.</span>
+    <span class="u-meta"><em>bioRxiv</em>, 2026</span>
   </a>
   <a class="u-pub" href="https://doi.org/10.1038/s41557-025-01915-8" target="_blank" rel="noopener">
     <img src="{{ 'images/publications/s41557-025-01915-8.png' | relative_url }}" alt="">
     <span class="u-pub-title">Nucleoside diphosphate kinase A (NME1) catalyses its own oligophosphorylation</span>
+    <span class="u-pub-authors">A. Celik, F. Schöpf, <strong>C.E. Stieger</strong> et al.</span>
     <span class="u-meta"><em>Nat. Chem.</em>, 2025</span>
-  </a>
-  <a class="u-pub" href="https://doi.org/10.1002/anie.202508656" target="_blank" rel="noopener">
-    <img src="{{ 'images/publications/anie-202508656.jpg' | relative_url }}" alt="">
-    <span class="u-pub-title">Unsaturated Phosphine Oxides for Modular Antibody Rebridging and Single Reagent Peptide-Cyclization-Bioconjugation</span>
-    <span class="u-meta"><em>Angew. Chem. Int. Ed.</em>, 2025</span>
   </a>
   <a class="u-pub" href="https://doi.org/10.1002/anie.202205348" target="_blank" rel="noopener">
     <img src="{{ 'images/publications/anie-202205348.jpg' | relative_url }}" alt="">
     <span class="u-pub-title">DFT-Guided Discovery of Ethynyl-Triazolyl-Phosphinates as Modular Electrophiles</span>
+    <span class="u-pub-authors"><strong>C.E. Stieger</strong>, Y. Park, M.A.R. de Geus et al.</span>
     <span class="u-meta"><em>Angew. Chem. Int. Ed.</em>, 2022</span>
   </a>
 </div>

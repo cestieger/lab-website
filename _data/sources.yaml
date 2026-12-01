@@ -111,7 +111,7 @@
   highlight: true
 - id: doi:10.1021/jacs.5c22349
   highlight: true
-- id: doi:10.1002/ANIE.202508656
+- id: doi:10.64898/2026.01.13.697720
   highlight: true
 - id: doi:10.1038/s41557-025-01915-8
   highlight: true
@@ -123,9 +123,13 @@
   image: images/publications/acscentsci-5c02277.jpg
 - id: doi:10.1021/jacs.5c22349
   image: images/publications/jacs-5c22349.jpg
-- id: doi:10.1002/ANIE.202508656
-  image: images/publications/anie-202508656.jpg
+- id: doi:10.64898/2026.01.13.697720
+  image: images/publications/parg-probes-2026.png
 - id: doi:10.1002/ANIE.202205348
   image: images/publications/anie-202205348.jpg
 - id: doi:10.1038/s41557-025-01915-8
   image: images/publications/s41557-025-01915-8.png
+
+# show the pArg-probe preprint as bioRxiv (ORCID lists it as openRxiv)
+- id: doi:10.64898/2026.01.13.697720
+  publisher: bioRxiv
