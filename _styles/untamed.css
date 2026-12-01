@@ -762,4 +762,21 @@ a.u-icon:hover {
   text-align: left !important;
 }
 
+.u-contact {
+  max-width: 560px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+.u-contact h2 {
+  margin: 0 0 0.6em !important;
+}
+
+.u-contact p {
+  margin: 0 0 1.8em;
+  color: var(--dark-gray);
+  text-align: center !important;
+  line-height: 1.7;
+}
+
 /*# sourceMappingURL=untamed.css.map */
