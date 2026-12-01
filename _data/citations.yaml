@@ -64,12 +64,14 @@
   - Han Sun
   - Stephan Sieber
   - Christian P.R. Hackenberger
-  publisher: openRxiv
+  publisher: bioRxiv
   date: '2026-01-13'
   link: https://doi.org/hcq7f7
   orcid: 0000-0001-5829-2307
-  plugin: orcid.py
-  file: orcid.yaml
+  plugin: sources.py
+  file: sources.yaml
+  highlight: true
+  image: images/publications/parg-probes-2026.png
 - id: doi:10.1016/J.BMCL.2026.130743
   title: An optimized RNF126-targeting covalent handle for molecular glue degraders
   authors:
@@ -211,8 +213,6 @@
   orcid: 0000-0001-5829-2307
   plugin: sources.py
   file: sources.yaml
-  highlight: true
-  image: images/publications/anie-202508656.jpg
 - id: doi:10.26434/CHEMRXIV-2024-T9N2B
   title: Chemoselective placement of unsaturated phosphorus electrophiles into ubiquitin
     for proximity-induced protein targeting
