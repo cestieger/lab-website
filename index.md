@@ -62,7 +62,7 @@
 </div>
 
 <div class="u-cta">
-  <a href="mailto:chs996@gmail.com" class="button">Get in touch</a>
+  <a href="mailto:cestieger@berkeley.edu" class="button">Get in touch</a>
 </div>
 
 {% include section.html %}
@@ -120,5 +120,5 @@
     85748 Garching bei München<br>
     Germany
   </p>
-  <a href="mailto:chs996@gmail.com" class="button">Email Christian</a>
+  <a href="mailto:cestieger@berkeley.edu" class="button">Email Christian</a>
 </div>

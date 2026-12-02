@@ -21,7 +21,7 @@ title: Impressum
 </p>
 
 <p>
-  E-Mail: <a href="mailto:chs996@gmail.com">chs996@gmail.com</a>
+  E-Mail: <a href="mailto:cestieger@berkeley.edu">cestieger@berkeley.edu</a>
 </p>
 
 <p class="u-legal-note">

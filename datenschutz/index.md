@@ -17,7 +17,7 @@ title: Datenschutz
   Technische Universität München<br>
   Department of Chemistry<br>
   Lichtenbergstraße 4, 85748 Garching bei München<br>
-  E-Mail: <a href="mailto:chs996@gmail.com">chs996@gmail.com</a>
+  E-Mail: <a href="mailto:cestieger@berkeley.edu">cestieger@berkeley.edu</a>
 </p>
 
 <h3>2. Hosting</h3>
