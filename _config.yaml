@@ -9,7 +9,13 @@ noindex: false
 # show posts dated in the future (e.g. the January 2027 opening post)
 future: true
 
-description: "Stieger Lab at the Technical University of Munich – Chemical Biology and Induced Proximity."
+description: "The Stieger Lab at the Technical University of Munich (TUM) works at the interface of synthetic chemistry, chemical biology and drug discovery: induced proximity, peptide chemistry, covalent drug discovery and epigenetics."
+
+# paste the content value from Google Search Console's "HTML tag" here
+google-site-verification: ""
+
+# shown after the site title in search results and link previews
+tagline: "Chemical Biology and Induced Proximity at TUM"
 header: images/header-gradient-v3.jpg
 footer: images/background.jpg
 proofer: false

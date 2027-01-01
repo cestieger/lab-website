@@ -22,6 +22,15 @@
 {% endif %}
 {% assign fulltitle = fulltitle | join: " | " %}
 
+{% if title == nil or title == "" %}
+  {% if site.tagline and site.tagline != "" %}
+    {% assign fulltitle = site.title | append: " | " | append: site.tagline %}
+  {% endif %}
+  {% assign title = fulltitle %}
+{% endif %}
+
+{% assign canonical = page.url | absolute_url %}
+
 {% assign subtitle = site.subtitle %}
 
 {% assign description = page.description | default: site.description %}
@@ -61,13 +70,15 @@
 <meta property="og:title" content="{{ title }}">
 <meta property="og:site_title" content="{{ site.title | xml_escape }}">
 <meta property="og:description" content="{{ description }}">
-<meta property="og:url" content="{{ url }}">
+<link rel="canonical" href="{{ canonical }}">
+
+<meta property="og:url" content="{{ canonical }}">
 <meta property="og:image" content="{{ share }}">
 <meta property="og:locale" content="en_US">
 
 <meta property="twitter:title" content="{{ title }}">
 <meta property="twitter:description" content="{{ description }}">
-<meta property="twitter:url" content="{{ url }}">
+<meta property="twitter:url" content="{{ canonical }}">
 <meta property="twitter:card" content="summary_large_image">
 <meta property="twitter:image" content="{{ share }}">
 
@@ -100,7 +111,7 @@
       "@type": "Organization",
       "logo": { "@type": "ImageObject", "url": "{{ icon }}" }
     },
-    "url": "{{ url }}"
+    "url": "{{ canonical }}"
   }
 </script>
 

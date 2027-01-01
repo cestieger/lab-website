@@ -1,3 +1,10 @@
-<!--
-  put your search engine verification (e.g. Google Search Console) tag here
--->
+{% comment %}
+  Search engine verification.
+  To verify the site in Google Search Console, choose the "HTML tag" method,
+  copy the content="..." value from the tag Google shows, and put it in
+  _config.yaml as:  google-site-verification: "THE_VALUE"
+{% endcomment %}
+
+{% if site.google-site-verification and site.google-site-verification != "" %}
+  <meta name="google-site-verification" content="{{ site.google-site-verification }}">
+{% endif %}
