@@ -1,1 +1,1 @@
-Sitemap: https://cestieger.github.io/lab-website/sitemap.xml
+Sitemap: https://stieger-lab.com/sitemap.xml
